@@ -1,0 +1,12 @@
+node_modules
+dist
+.DS_Store
+backend/data/*.tmp
+
+frontend/node_modules
+frontend/dist
+frontend/.DS_Store
+
+backend/node_modules
+backend/dist
+backend/.DS_Store

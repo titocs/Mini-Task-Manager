@@ -1,0 +1,38 @@
+[
+  {
+    "id": "06d88828-8f88-46cf-b7e3-cb90bacdf251",
+    "taskId": "1bb87574-fb6a-4340-a146-e462a7e8861c",
+    "actorId": "actor-1",
+    "actorName": "Tito",
+    "fromStatus": "to_do",
+    "toStatus": "pending",
+    "createdAt": "2026-06-12T07:56:59.978Z"
+  },
+  {
+    "id": "af755bc1-6c8a-4d13-994d-7a054451cfb5",
+    "taskId": "1bb87574-fb6a-4340-a146-e462a7e8861c",
+    "actorId": "actor-1",
+    "actorName": "Tito",
+    "fromStatus": "pending",
+    "toStatus": "in_progress",
+    "createdAt": "2026-06-12T07:57:03.137Z"
+  },
+  {
+    "id": "4073f7eb-3be6-48e2-9740-9cc2e578ffda",
+    "taskId": "1bb87574-fb6a-4340-a146-e462a7e8861c",
+    "actorId": "actor-3",
+    "actorName": "Septio",
+    "fromStatus": "in_progress",
+    "toStatus": "done",
+    "createdAt": "2026-06-12T07:57:07.341Z"
+  },
+  {
+    "id": "79b1f584-8523-4a69-b470-f572cf645a26",
+    "taskId": "43205aea-9442-4815-a957-053f2317ba68",
+    "actorId": "actor-2",
+    "actorName": "Candra",
+    "fromStatus": "to_do",
+    "toStatus": "pending",
+    "createdAt": "2026-06-12T07:57:22.743Z"
+  }
+]

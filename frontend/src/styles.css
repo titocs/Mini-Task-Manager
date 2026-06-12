@@ -1,0 +1,268 @@
+:root {
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  color: #1a2233;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.8rem 1.2rem;
+  cursor: pointer;
+  background: #d7dde8;
+  color: #1a2233;
+  transition:
+    transform 140ms ease,
+    background 140ms ease;
+}
+
+button:hover:enabled {
+  transform: translateY(-1px);
+  background: #c4d0e4;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button.primary {
+  background: #1f5eff;
+  color: white;
+}
+
+button.primary:hover:enabled {
+  background: #184fdb;
+}
+
+button.danger {
+  background: #f6d3d2;
+  color: #923132;
+}
+
+button.danger:hover:enabled {
+  background: #efb8b7;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  border: 1px solid rgba(26, 34, 51, 0.14);
+  border-radius: 18px;
+  padding: 0.95rem 1rem;
+  background: rgba(255, 255, 255, 0.82);
+}
+
+label {
+  display: grid;
+  gap: 0.5rem;
+}
+
+label span {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.app-shell {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+}
+
+.hero {
+  padding: 1rem 0 2rem;
+}
+
+.hero h1 {
+  max-width: 900px;
+  margin: 0.3rem 0 0.8rem;
+  font-size: clamp(2.3rem, 5vw, 4.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.05em;
+}
+
+.hero-copy {
+  max-width: 760px;
+  margin: 0;
+  color: #475166;
+  font-size: 1.1rem;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #9b5d20;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.panel {
+  border: 1px solid rgba(26, 34, 51, 0.08);
+  border-radius: 28px;
+  padding: 1.4rem;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 18px 40px rgba(57, 67, 90, 0.08);
+}
+
+.panel-heading {
+  margin-bottom: 1.1rem;
+}
+
+.panel-heading h2 {
+  margin: 0.35rem 0 0;
+  font-size: 1.45rem;
+}
+
+.create-button {
+  color: white;
+  background-color: #1f5eff;
+  cursor: pointer;
+  transition: color 140ms ease;
+}
+
+.task-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.actor-picker {
+  margin-bottom: 1rem;
+}
+
+.task-grid,
+.audit-log-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.task-card,
+.audit-log-card {
+  border-radius: 24px;
+  padding: 1.1rem;
+  background: rgba(248, 250, 253, 0.9);
+  border: 1px solid rgba(26, 34, 51, 0.08);
+}
+
+.task-card-header,
+.audit-log-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.task-card h3 {
+  margin: 1rem 0 0.35rem;
+  font-size: 1.25rem;
+}
+
+.task-card p {
+  margin: 0 0 1.1rem;
+  color: #51607b;
+}
+
+.task-date,
+.audit-log-card span {
+  color: #66738b;
+  font-size: 0.9rem;
+}
+
+.task-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.status-to_do {
+  background: #e4ecff;
+  color: #2452b8;
+}
+
+.status-pending {
+  background: #fff0d1;
+  color: #8e5c02;
+}
+
+.status-in_progress {
+  background: #d9f3ea;
+  color: #0d6b54;
+}
+
+.status-done {
+  background: #dde2ea;
+  color: #394256;
+}
+
+.empty-state,
+.error-banner {
+  border-radius: 22px;
+  padding: 1rem 1.1rem;
+}
+
+.empty-state {
+  background: rgba(241, 244, 248, 0.8);
+  color: #5c6881;
+}
+
+.error-banner {
+  margin-bottom: 1.25rem;
+  background: #ffe3e1;
+  color: #8f2a29;
+  border: 1px solid rgba(143, 42, 41, 0.12);
+}
+
+code {
+  font-family: "SF Mono", "Menlo", monospace;
+}
+
+@media (max-width: 860px) {
+  .app-shell {
+    padding: 2rem 1rem 3rem;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .task-card-header,
+  .audit-log-card {
+    flex-direction: column;
+  }
+}
